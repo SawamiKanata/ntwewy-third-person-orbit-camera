@@ -8,6 +8,12 @@ A field camera mod for *NEO: The World Ends with You* on Windows PC.
 
 Explore Shibuya from a camera that orbits your character. Turn to look down a side street, pull back for a wider view, or move in for a close-up. During field exploration, the camera moves closer when a wall blocks the view and eases back when the path clears.
 
+![Rindo facing Scramble Crossing from behind](images/scramble-crossing.png)
+
+| Low angle | Side view |
+| --- | --- |
+| ![Looking up at Rindo and the surrounding buildings](images/low-angle.png) | ![Rindo seen from the side above a busy road](images/side-view.png) |
+
 ## Controls
 
 | Input | Action |
@@ -26,4 +32,4 @@ At very close range, your character fades to keep the view clear. Some camera an
 3. Click **Import** and select `camera.kanataN` directly. No extraction is needed.
 4. Right-click the camera mod in your library, choose **Apply**, then launch the game.
 
-The camera works independently of the character switching mod. To remove it from the game, close the game and choose **Cancel application** in kanata.
+The camera works independently of [Character Switcher and Party Editor](https://github.com/SawamiKanata/ntwewy-character-switcher-and-party-editor). To remove it from the game, close the game and choose **Cancel application** in kanata.
