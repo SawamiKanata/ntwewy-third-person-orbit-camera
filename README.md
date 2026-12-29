@@ -2,9 +2,9 @@
 
 A field camera mod for *NEO: The World Ends with You* on Windows PC.
 
-**Everscape is the sole creator of this mod.** SawamiKanata hosts and distributes it on GitHub.
+**Mod by Everscape** · Distributed on GitHub by SawamiKanata.
 
-The original signed package lists SawamiKanata in its author field, so you may see that name in the loader. All development credit goes to Everscape.
+The original signed package lists SawamiKanata in its author field, so you may see that name in the loader.
 
 [**Download camera.kanataN**](https://github.com/SawamiKanata/ntwewy-third-person-orbit-camera/releases/latest/download/camera.kanataN) · [Release notes](https://github.com/SawamiKanata/ntwewy-third-person-orbit-camera/releases/latest) · [Required mod loader](https://github.com/SawamiKanata/kanata-ntwewy-mod-loader-releases/releases/latest)
 
